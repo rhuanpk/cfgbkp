@@ -80,13 +80,14 @@ mychecking() {
 			-path '*/.config/libreoffice/*/user/extensions/bundled/registry' -prune \
 		\) \
 		-not \( \
+			-iname '**conflict*.mp3' -o \
 			-name 'plugin-conflict.js' -o \
 			-name 'conflict-detection.preload.js' -o \
 			-name 'conflict-detection.preload.js.map' -o \
 			-name 'fc-conflist' \
 		\) \
 		\( \
-			-iname '*confli*' -o \
+			-iname '*conflict*' -o \
 			-name '*.swp' -o \
 			-name '*.tmp' \
 		\)
