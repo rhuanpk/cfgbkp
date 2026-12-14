@@ -108,10 +108,10 @@
 		"states": {
 			"critical": 90
 		},
-		"format": "<span color='#10e3e3'></span> {used}GiB",
-		"format-alt": "<span color='#10e3e3'></span> {used}GiB (<span color='#ff00ff'>{total}/{percentage}%</span>)",
-		"format-critical": "<span color='#10e3e3'></span> <span color='#ff0033'>{used}GiB</span> (<span color='#ff0033'>{total}/{percentage}%</span>)",
-		"tooltip-format": "SWAP: {swapUsed}/{swapTotal}GiB ({swapPercentage}%)",
+		"format": "<span color='#10e3e3'></span> {used:.2f}GiB",
+		"format-alt": "<span color='#10e3e3'></span> {used:.2f}GiB (<span color='#ff00ff'>{total}/{percentage}%</span>)",
+		"format-critical": "<span color='#10e3e3'></span> <span color='#ff0033'>{used:.2f}GiB</span> (<span color='#ff0033'>{total}/{percentage}%</span>)",
+		"tooltip-format": "SWAP: {swapUsed:.2f}/{swapTotal}GiB ({swapPercentage}%)",
 		"interval": 3,
 		"on-click-right": "terminator -x htop"
 	},
